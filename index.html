@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" id="html-root">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Coin Carrière – Recrutement Hôtellerie & Restauration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ══════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <img src="logo coin carriere.jpeg" alt="Coin Carrière" class="nav-logo" />
+    <div class="nav-actions">
+      <button class="lang-btn" onclick="toggleLang()">
+        <span id="langLabel">🇲🇦 AR</span>
+      </button>
+      <button class="btn-cta-nav" onclick="openModal()">
+        <span data-fr="Essayer gratuitement" data-ar="جرّب مجانًا">Essayer gratuitement</span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════
+     HERO  (créa BOF)
+══════════════════════════════════════ -->
+<section class="hero" id="hero">
+  <div class="hero-container">
+
+    <div class="hero-left">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span data-fr="🏆 Plateforme N°1 Hôtellerie-Restauration" data-ar="🏆 المنصة الأولى في الفندقة والمطاعم">🏆 Plateforme N°1 Hôtellerie-Restauration</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span data-fr="Votre premier" data-ar="توظيفك الأول">Votre premier</span><br />
+        <span data-fr="recrutement est" data-ar="مجاني تمامًا">recrutement est</span><br />
+        <span class="accent-gold" data-fr="100% OFFERT 🎁" data-ar="100% مجاني 🎁">100% OFFERT 🎁</span>
+      </h1>
+
+      <p class="hero-sub" data-fr="Trouvez vos talents en hôtellerie et restauration en moins de 48h. Profils certifiés, vérifiés, opérationnels dès le 1er jour." data-ar="اعثر على مواهب الفندقة والمطاعم في أقل من 48 ساعة. ملفات معتمدة وجاهزة من اليوم الأول.">
+        Trouvez vos talents en hôtellerie et restauration en moins de <strong>48h</strong>. Profils certifiés, vérifiés, opérationnels dès le 1er jour.
+      </p>
+
+      <div class="social-proof">
+        <span class="sp-stars">★★★★★</span>
+        <span data-fr="Déjà <strong>+1 000 recrutements réussis</strong> par nos partenaires" data-ar="أكثر من <strong>1000 توظيف ناجح</strong> لدى شركائنا">Déjà <strong>+1 000 recrutements réussis</strong> par nos partenaires</span>
+      </div>
+
+      <div class="hero-btns">
+        <button class="btn-primary btn-pulse" onclick="openModal()">
+          <span data-fr="ESSAYER GRATUITEMENT →" data-ar="جرّب مجانًا →">ESSAYER GRATUITEMENT →</span>
+        </button>
+        <button class="btn-outline" onclick="scrollToId('solutions')">
+          <span data-fr="Comment ça marche ↓" data-ar="كيف يعمل ↓">Comment ça marche ↓</span>
+        </button>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hs-item"><span class="hs-num">+1 000</span><span class="hs-lab" data-fr="Recrutements" data-ar="توظيف">Recrutements</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs-item"><span class="hs-num">48h</span><span class="hs-lab" data-fr="Délai moyen" data-ar="في المتوسط">Délai moyen</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs-item"><span class="hs-num">98%</span><span class="hs-lab" data-fr="Satisfaction" data-ar="رضا العملاء">Satisfaction</span></div>
+        <div class="hs-sep"></div>
+        <div class="hs-item"><span class="hs-num gold">0€</span><span class="hs-lab" data-fr="1er recrutement" data-ar="التوظيف الأول">1er recrutement</span></div>
+      </div>
+    </div>
+
+    <!-- Créa BOF cliquable -->
+    <div class="hero-right">
+      <div class="crea-block">
+        <img src="BOF6.jpg" alt="Votre premier recrutement offert" class="crea-img" />
+        <button class="crea-cta-btn" onclick="openModal()">
+          <span data-fr="ESSAYER GRATUITEMENT →" data-ar="جرّب مجانًا →">ESSAYER GRATUITEMENT →</span>
+        </button>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TRUST STRIP
+══════════════════════════════════════ -->
+<section class="trust-strip">
+  <p class="trust-label" data-fr="Ils nous font confiance" data-ar="يثقون بنا">Ils nous font confiance</p>
+  <div class="trust-track-wrap">
+    <div class="trust-track">
+      <span class="tp">Sofitel</span><span class="tp">Four Seasons</span><span class="tp">Kenzi Hotels</span>
+      <span class="tp">Hyatt Regency</span><span class="tp">Mövenpick</span><span class="tp">Hilton</span>
+      <span class="tp">Marriott</span><span class="tp">Novotel</span><span class="tp">Pullman</span>
+      <span class="tp">La Maison Arabe</span><span class="tp">Rick's Café</span><span class="tp">Paul Maroc</span>
+      <span class="tp">Sofitel</span><span class="tp">Four Seasons</span><span class="tp">Kenzi Hotels</span>
+      <span class="tp">Hyatt Regency</span><span class="tp">Mövenpick</span><span class="tp">Hilton</span>
+      <span class="tp">Marriott</span><span class="tp">Novotel</span><span class="tp">Pullman</span>
+      <span class="tp">La Maison Arabe</span><span class="tp">Rick's Café</span><span class="tp">Paul Maroc</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TOF – PAIN POINTS  (créa TOF cliquable)
+══════════════════════════════════════ -->
+<section class="tof-section" id="tof">
+  <div class="section-container">
+    <div class="section-top-center">
+      <span class="section-badge" data-fr="Vous reconnaissez-vous ?" data-ar="هل تجد نفسك في هذا؟">Vous reconnaissez-vous ?</span>
+      <h2 class="section-title" data-fr="Ces problèmes coûtent cher à votre établissement" data-ar="هذه المشاكل تكلّف منشأتك الكثير">Ces problèmes coûtent cher<br />à votre établissement</h2>
+    </div>
+
+    <div class="tof-grid">
+      <!-- Créa TOF cliquable -->
+      <div class="crea-block">
+        <img src="TOF6.jpg" alt="Marre des serveurs qui vous lâchent" class="crea-img" />
+        <button class="crea-cta-btn crea-cta-dark" onclick="openModal()">
+          <span data-fr="EN SAVOIR PLUS →" data-ar="اعرف أكثر →">EN SAVOIR PLUS →</span>
+        </button>
+      </div>
+
+      <!-- 2×2 cards -->
+      <div class="pain-cards">
+        <div class="pain-card reveal">
+          <div class="pc-icon">😤</div>
+          <h4 data-fr="Serveur absent le jour J ?" data-ar="النادل غائب في اليوم الأهم؟">Serveur absent le jour J ?</h4>
+          <p data-fr="Un service raté = des avis négatifs. Vous méritez des profils fiables et disponibles maintenant." data-ar="خدمة فاشلة = تقييمات سلبية. تستحق ملفات موثوقة ومتاحة الآن.">Un service raté = des avis négatifs. Vous méritez des profils fiables et disponibles maintenant.</p>
+        </div>
+        <div class="pain-card reveal">
+          <div class="pc-icon">⏳</div>
+          <h4 data-fr="Des semaines à recruter sans résultat ?" data-ar="أسابيع من التوظيف بلا نتيجة؟">Des semaines à recruter sans résultat ?</h4>
+          <p data-fr="Nos candidats sont pré-qualifiés et prêts à travailler. Zéro perte de temps." data-ar="مرشحونا مؤهلون مسبقًا وجاهزون للعمل. صفر مضيعة للوقت.">Nos candidats sont pré-qualifiés et prêts à travailler. Zéro perte de temps.</p>
+        </div>
+        <div class="pain-card reveal">
+          <div class="pc-icon">🔄</div>
+          <h4 data-fr="Turnover élevé qui épuise vos équipes ?" data-ar="معدل دوران مرتفع يُنهك فرقك؟">Turnover élevé qui épuise vos équipes ?</h4>
+          <p data-fr="Nous vérifions la motivation et la stabilité de chaque candidat avant de vous le présenter." data-ar="نتحقق من دوافع كل مرشح قبل تقديمه.">Nous vérifions la motivation et la stabilité de chaque candidat avant de vous le présenter.</p>
+        </div>
+        <div class="pain-card reveal">
+          <div class="pc-icon">💸</div>
+          <h4 data-fr="Recrutement coûteux & inefficace ?" data-ar="توظيف مكلف وغير فعال؟">Recrutement coûteux & inefficace ?</h4>
+          <p data-fr="Votre 1er recrutement est offert. Économisez du temps et de l'argent dès aujourd'hui." data-ar="توظيفك الأول مجاني. وفّر الوقت والمال من اليوم.">Votre 1er recrutement est offert. Économisez du temps et de l'argent dès aujourd'hui.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     MOF – SOLUTIONS  (créa MOF cliquable)
+══════════════════════════════════════ -->
+<section class="mof-section" id="solutions">
+  <div class="section-container">
+    <div class="section-top-center">
+      <span class="section-badge badge-white" data-fr="Notre méthode" data-ar="منهجيتنا">Notre méthode</span>
+      <h2 class="section-title white" data-fr="Des profils certifiés. Des résultats concrets." data-ar="ملفات معتمدة. نتائج ملموسة.">Des profils certifiés.<br />Des résultats concrets.</h2>
+    </div>
+
+    <div class="mof-grid">
+      <div class="mof-steps">
+        <div class="step-card reveal">
+          <div class="step-num">01</div>
+          <div class="step-body">
+            <div class="step-icon">🏅</div>
+            <h4 data-fr="Candidats évalués sur les compétences clés" data-ar="مرشحون يُقيَّمون على الكفاءات الأساسية">Candidats évalués sur les compétences clés</h4>
+            <p data-fr="Tests pratiques, évaluation comportementale, vérification des références." data-ar="اختبارات عملية، تقييم سلوكي، التحقق من المراجع.">Tests pratiques, évaluation comportementale, vérification des références.</p>
+          </div>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">02</div>
+          <div class="step-body">
+            <div class="step-icon">⚡</div>
+            <h4 data-fr="Recrutement plus rapide et plus fiable" data-ar="توظيف أسرع وأكثر موثوقية">Recrutement plus rapide et plus fiable</h4>
+            <p data-fr="Profils disponibles en moins de 48h. Vous gagnez du temps, on fait le tri." data-ar="ملفات متاحة في أقل من 48 ساعة. أنت توفر الوقت ونحن نختار.">Profils disponibles en moins de 48h. Vous gagnez du temps, on fait le tri.</p>
+          </div>
+        </div>
+        <div class="step-card reveal">
+          <div class="step-num">03</div>
+          <div class="step-body">
+            <div class="step-icon">🤝</div>
+            <h4 data-fr="Talents opérationnels dès le premier jour" data-ar="مواهب جاهزة من اليوم الأول">Talents opérationnels dès le premier jour</h4>
+            <p data-fr="Formés aux standards hôteliers. Zéro formation requise de votre part." data-ar="مدربون على المعايير الفندقية. لا تدريب مطلوب منك.">Formés aux standards hôteliers. Zéro formation requise de votre part.</p>
+          </div>
+        </div>
+
+        <div class="mof-testi">
+          <div class="mt-stars">★★★★★</div>
+          <p data-fr='"Grace à CoinCarrière, nous recrutons des profils de qualité qui font vraiment la différence dans notre restaurant"' data-ar='"بفضل CoinCarrière، نوظّف ملفات ذات جودة تحدث فرقًا حقيقيًا في مطعمنا"'>"Grace à CoinCarrière, nous recrutons des profils de qualité qui font vraiment la différence dans notre restaurant"</p>
+          <span data-fr="— Responsable RH, Hôtel 5★" data-ar="— مسؤول الموارد البشرية، فندق 5★">— Responsable RH, Hôtel 5★</span>
+        </div>
+
+        <button class="btn-gold" onclick="openModal()">
+          <span data-fr="DÉCOUVRIR NOS SOLUTIONS →" data-ar="اكتشف حلولنا →">DÉCOUVRIR NOS SOLUTIONS →</span>
+        </button>
+      </div>
+
+      <!-- Créa MOF cliquable -->
+      <div class="crea-block">
+        <img src="MOF6.jpg" alt="Des profils certifiés, des résultats concrets" class="crea-img" />
+        <button class="crea-cta-btn" onclick="openModal()">
+          <span data-fr="DÉCOUVRIR NOS SOLUTIONS →" data-ar="اكتشف حلولنا →">DÉCOUVRIR NOS SOLUTIONS →</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     MÉTIERS
+══════════════════════════════════════ -->
+<section class="metiers-section" id="metiers">
+  <div class="section-container">
+    <div class="section-top-center">
+      <span class="section-badge" data-fr="Tous les postes" data-ar="جميع المناصب">Tous les postes</span>
+      <h2 class="section-title" data-fr="Nous recrutons pour tous les métiers" data-ar="نوظّف لجميع المهن">Nous recrutons pour tous les métiers</h2>
+    </div>
+    <div class="metiers-cats">
+      <div class="mcat reveal">
+        <div class="mcat-title">🍳 <span data-fr="Cuisine" data-ar="المطبخ">Cuisine</span></div>
+        <div class="mcat-pills">
+          <span class="mpill">👨‍🍳 <span data-fr="Chef de cuisine" data-ar="رئيس الطهاة">Chef de cuisine</span></span>
+          <span class="mpill">🥗 <span data-fr="Commis de cuisine" data-ar="مساعد الطهي">Commis de cuisine</span></span>
+          <span class="mpill">🧁 <span data-fr="Chef pâtissier" data-ar="رئيس الحلويات">Chef pâtissier</span></span>
+          <span class="mpill">🍕 <span data-fr="Pizzaiolo" data-ar="صانع البيتزا">Pizzaiolo</span></span>
+        </div>
+      </div>
+      <div class="mcat reveal">
+        <div class="mcat-title">🍽️ <span data-fr="Salle & Bar" data-ar="القاعة والبار">Salle & Bar</span></div>
+        <div class="mcat-pills">
+          <span class="mpill">🍽️ <span data-fr="Serveur / Serveuse" data-ar="نادل / نادلة">Serveur / Serveuse</span></span>
+          <span class="mpill">🧑‍💼 <span data-fr="Maître d'hôtel" data-ar="مدير قاعة">Maître d'hôtel</span></span>
+          <span class="mpill">🍸 <span data-fr="Barman / Barmaid" data-ar="بارمان">Barman / Barmaid</span></span>
+          <span class="mpill">☕ <span data-fr="Barista" data-ar="باريستا">Barista</span></span>
+        </div>
+      </div>
+      <div class="mcat reveal">
+        <div class="mcat-title">🏨 <span data-fr="Accueil & Réception" data-ar="الاستقبال">Accueil & Réception</span></div>
+        <div class="mcat-pills">
+          <span class="mpill">🏨 <span data-fr="Réceptionniste" data-ar="موظف استقبال">Réceptionniste</span></span>
+          <span class="mpill">🛎️ <span data-fr="Concierge" data-ar="كونسيرج">Concierge</span></span>
+          <span class="mpill">📋 <span data-fr="Assistant RH" data-ar="مساعد الموارد البشرية">Assistant RH</span></span>
+        </div>
+      </div>
+      <div class="mcat reveal">
+        <div class="mcat-title">🛏️ <span data-fr="Hébergement" data-ar="الإقامة">Hébergement</span></div>
+        <div class="mcat-pills">
+          <span class="mpill">🧹 <span data-fr="Femme de chambre" data-ar="عاملة غرف">Femme de chambre</span></span>
+          <span class="mpill">🧺 <span data-fr="Gouvernante" data-ar="مديرة الغرف">Gouvernante</span></span>
+          <span class="mpill">🔧 <span data-fr="Technicien maintenance" data-ar="فني صيانة">Technicien maintenance</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="metiers-cta">
+      <p data-fr="Votre poste n'est pas listé ? Nous recrutons pour tous les profils !" data-ar="منصبك غير مدرج؟ نوظّف لجميع الملفات!">Votre poste n'est pas listé ? Nous recrutons pour tous les profils !</p>
+      <button class="btn-primary" onclick="openModal()">
+        <span data-fr="Nous contacter →" data-ar="تواصل معنا →">Nous contacter →</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     STATS BAND
+══════════════════════════════════════ -->
+<section class="stats-band">
+  <div class="stats-inner">
+    <div class="stat-item"><span class="stat-n">+1 000</span><span class="stat-l" data-fr="Recrutements réussis" data-ar="توظيف ناجح">Recrutements réussis</span></div>
+    <div class="stat-div"></div>
+    <div class="stat-item"><span class="stat-n">48h</span><span class="stat-l" data-fr="Délai moyen" data-ar="متوسط الوقت">Délai moyen</span></div>
+    <div class="stat-div"></div>
+    <div class="stat-item"><span class="stat-n">98%</span><span class="stat-l" data-fr="Taux de satisfaction" data-ar="معدل الرضا">Taux de satisfaction</span></div>
+    <div class="stat-div"></div>
+    <div class="stat-item"><span class="stat-n gold">0€</span><span class="stat-l" data-fr="Pour votre 1er recrutement" data-ar="لتوظيفك الأول">Pour votre 1er recrutement</span></div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     TÉMOIGNAGES
+══════════════════════════════════════ -->
+<section class="testi-section" id="testimonials">
+  <div class="section-container">
+    <div class="section-top-center">
+      <span class="section-badge" data-fr="Ils témoignent" data-ar="شهاداتهم">Ils témoignent</span>
+      <h2 class="section-title" data-fr="Ce que nos clients disent de nous" data-ar="ما يقوله عملاؤنا">Ce que nos clients disent de nous</h2>
+      <p class="global-rating">★★★★★ <span>4.9/5 · <span data-fr="+200 avis vérifiés" data-ar="+200 تقييم موثق">+200 avis vérifiés</span></span></p>
+    </div>
+    <div class="testi-viewport" id="testiViewport">
+      <div class="testi-track" id="testiTrack">
+
+        <div class="tcard">
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-quote" data-fr='"Grâce à Coin Carrière, nous avons recruté 3 serveurs qualifiés en 2 jours. Profils impeccables, vérifiés. Je recommande à 100% !"' data-ar='"بفضل Coin Carrière، وظّفنا 3 نادلين مؤهلين في يومين. ملفات لا تشوبها شائبة. أنصح بهم 100%!"'>"Grâce à Coin Carrière, nous avons recruté 3 serveurs qualifiés en 2 jours. Profils impeccables, vérifiés. Je recommande à 100% !"</p>
+          <div class="tc-auth"><span class="tc-av">👩‍💼</span><div><strong>Yasmine B.</strong><br /><small data-fr="Directrice – Hôtel Le Sultan ★★★★" data-ar="مديرة – فندق لو سلطان ★★★★">Directrice – Hôtel Le Sultan ★★★★</small></div></div>
+        </div>
+
+        <div class="tcard">
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-quote" data-fr='"Avant Coin Carrière, je perdais des semaines à chercher un chef. Maintenant j\'ai un profil en 24h et il est encore là 1 an plus tard !"' data-ar='"قبل Coin Carrière كنت أضيع أسابيع في البحث. الآن أحصل على ملف في 24 ساعة وما زال معي بعد سنة!"'>"Avant Coin Carrière, je perdais des semaines à chercher un chef. Maintenant j'ai un profil en 24h et il est encore là 1 an plus tard !"</p>
+          <div class="tc-auth"><span class="tc-av">👨‍🍳</span><div><strong>Karim A.</strong><br /><small data-fr="Propriétaire – Restaurant Saveurs d'Orient" data-ar="صاحب مطعم نكهات الشرق">Propriétaire – Restaurant Saveurs d'Orient</small></div></div>
+        </div>
+
+        <div class="tcard">
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-quote" data-fr='"Le 1er recrutement offert, c\'est ce qui m\'a convaincu d\'essayer. Je suis client fidèle depuis 2 ans. Service excellent !"' data-ar='"التوظيف الأول المجاني هو ما أقنعني بالتجربة. أصبحت عميلًا وفيًّا منذ سنتين. خدمة ممتازة!"'>"Le 1er recrutement offert, c'est ce qui m'a convaincu d'essayer. Je suis client fidèle depuis 2 ans. Service excellent !"</p>
+          <div class="tc-auth"><span class="tc-av">🧑‍💼</span><div><strong>Omar K.</strong><br /><small data-fr="Gérant – Café-Restaurant Les Deux Rives" data-ar="مدير – مقهى ومطعم الضفتين">Gérant – Café-Restaurant Les Deux Rives</small></div></div>
+        </div>
+
+        <div class="tcard">
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-quote" data-fr='"Notre hôtel ouvre la saison avec une équipe complète pour la première fois ! Coin Carrière a transformé notre façon de recruter."' data-ar='"فندقنا يفتتح الموسم بفريق كامل للمرة الأولى! Coin Carrière غيّر أسلوب توظيفنا."'>"Notre hôtel ouvre la saison avec une équipe complète pour la première fois ! Coin Carrière a transformé notre façon de recruter."</p>
+          <div class="tc-auth"><span class="tc-av">👩‍🏨</span><div><strong>Leila M.</strong><br /><small data-fr="DRH – Groupe Hôtelier Méditerranée" data-ar="مدير الموارد البشرية – مجموعة فنادق المتوسط">DRH – Groupe Hôtelier Méditerranée</small></div></div>
+        </div>
+
+        <div class="tcard">
+          <div class="tc-stars">★★★★★</div>
+          <p class="tc-quote" data-fr='"Recrutement rapide, profils sérieux, suivi excellent. Exactement ce dont on avait besoin pour notre nouveau restaurant."' data-ar='"توظيف سريع، ملفات جادة، متابعة ممتازة. هذا بالضبط ما احتجناه لمطعمنا الجديد."'>"Recrutement rapide, profils sérieux, suivi excellent. Exactement ce dont on avait besoin pour notre nouveau restaurant."</p>
+          <div class="tc-auth"><span class="tc-av">👨‍🍽️</span><div><strong>Mehdi R.</strong><br /><small data-fr="Chef propriétaire – La Table du Chef" data-ar="طاهٍ وصاحب مطعم طاولة الشيف">Chef propriétaire – La Table du Chef</small></div></div>
+        </div>
+
+      </div>
+    </div>
+    <div class="testi-nav">
+      <button class="tn-btn" onclick="moveTesti(-1)">←</button>
+      <div class="tn-dots" id="tnDots"></div>
+      <button class="tn-btn" onclick="moveTesti(1)">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     BOF – CTA FINAL  (créa BOF cliquable)
+══════════════════════════════════════ -->
+<section class="cta-section" id="cta">
+  <div class="cta-inner">
+    <div class="cta-text">
+      <div class="cta-badge">🔥 <span data-fr="Offre limitée" data-ar="عرض محدود">Offre limitée</span></div>
+      <h2>
+        <span data-fr="Votre premier recrutement est" data-ar="توظيفك الأول">Votre premier recrutement est</span>
+        <span class="accent-gold"> 100% OFFERT</span>
+      </h2>
+      <p data-fr="Ne laissez plus un poste vacant ralentir votre établissement. Rejoignez +100 partenaires qui font confiance à Coin Carrière." data-ar="لا تدع منصبًا شاغرًا يبطئ منشأتك. انضم إلى أكثر من 100 شريك يثق في Coin Carrière.">Ne laissez plus un poste vacant ralentir votre établissement. Rejoignez +100 partenaires qui font confiance à Coin Carrière.</p>
+      <ul class="cta-checks">
+        <li>✅ <span data-fr="Sans engagement" data-ar="بدون التزام">Sans engagement</span></li>
+        <li>✅ <span data-fr="Profils vérifiés sous 48h" data-ar="ملفات موثقة خلال 48 ساعة">Profils vérifiés sous 48h</span></li>
+        <li>✅ <span data-fr="Garantie satisfaction" data-ar="ضمان الرضا">Garantie satisfaction</span></li>
+        <li>✅ <span data-fr="Accompagnement personnalisé" data-ar="دعم شخصي">Accompagnement personnalisé</span></li>
+      </ul>
+      <button class="btn-primary btn-xl btn-pulse" onclick="openModal()">
+        <span data-fr="🎁 Je réclame mon recrutement gratuit →" data-ar="🎁 أطالب بتوظيفي المجاني →">🎁 Je réclame mon recrutement gratuit →</span>
+      </button>
+      <p class="urgency" data-fr="⏰ 47 établissements ont demandé leur recrutement gratuit cette semaine" data-ar="⏰ 47 منشأة طلبت توظيلها المجاني هذا الأسبوع">⏰ 47 établissements ont demandé leur recrutement gratuit cette semaine</p>
+    </div>
+
+    <!-- Créa BOF cliquable -->
+    <div class="crea-block crea-block-cta">
+      <img src="BOF6.jpg" alt="Essayer gratuitement" class="crea-img" />
+      <button class="crea-cta-btn" onclick="openModal()">
+        <span data-fr="ESSAYER GRATUITEMENT →" data-ar="جرّب مجانًا →">ESSAYER GRATUITEMENT →</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="logo coin carriere.jpeg" alt="Coin Carrière" class="footer-logo" />
+      <p data-fr="La plateforme de recrutement spécialisée en Hôtellerie & Restauration." data-ar="منصة التوظيف المتخصصة في الفندقة والمطاعم.">La plateforme de recrutement spécialisée en Hôtellerie & Restauration.</p>
+      <div class="footer-socials">
+        <a href="#" class="fsoc">📘</a>
+        <a href="#" class="fsoc">📸</a>
+        <a href="#" class="fsoc">💼</a>
+      </div>
+    </div>
+    <div class="footer-nav">
+      <h4 data-fr="Navigation" data-ar="التنقل">Navigation</h4>
+      <a href="#tof" data-fr="Problèmes résolus" data-ar="المشاكل المحلولة">Problèmes résolus</a>
+      <a href="#solutions" data-fr="Nos Solutions" data-ar="حلولنا">Nos Solutions</a>
+      <a href="#metiers" data-fr="Nos Métiers" data-ar="مهننا">Nos Métiers</a>
+      <a href="#testimonials" data-fr="Témoignages" data-ar="الشهادات">Témoignages</a>
+    </div>
+    <div class="footer-contact">
+      <h4 data-fr="Contact" data-ar="تواصل معنا">Contact</h4>
+      <p>📧 contact@coincarriere.com</p>
+      <p>📞 <a href="tel:+21225256903">+212 5 25 69 03</a></p>
+      <p>💬 <a href="https://wa.me/21225256903" target="_blank" rel="noopener">WhatsApp</a></p>
+      <p>📍 Casablanca, Maroc</p>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p data-fr="© 2025 Coin Carrière. Tous droits réservés." data-ar="© 2025 Coin Carrière. جميع الحقوق محفوظة.">© 2025 Coin Carrière. Tous droits réservés.</p>
+  </div>
+</footer>
+
+<!-- ══════════════════════════════════════
+     MODAL LEAD FORM
+══════════════════════════════════════ -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeBg(event)">
+  <div class="modal-box" id="modalBox">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div class="modal-badge">🎁 <span data-fr="1er Recrutement Offert" data-ar="التوظيف الأول مجاناً">1er Recrutement Offert</span></div>
+    <h2 class="modal-title" data-fr="Démarrez votre recrutement gratuit" data-ar="ابدأ توظيفك المجاني">Démarrez votre recrutement gratuit</h2>
+    <p class="modal-sub" data-fr="Un conseiller vous contacte sous 24h." data-ar="سيتصل بك مستشار خلال 24 ساعة.">Un conseiller vous contacte sous 24h.</p>
+
+    <form class="lead-form" id="leadForm" onsubmit="submitForm(event)" autocomplete="off">
+      <div class="frow">
+        <div class="fgroup">
+          <label data-fr="Prénom *" data-ar="الاسم الأول *">Prénom *</label>
+          <input type="text" id="fPrenom" placeholder="Ahmed" required />
+        </div>
+        <div class="fgroup">
+          <label data-fr="Nom *" data-ar="اللقب *">Nom *</label>
+          <input type="text" id="fNom" placeholder="Benali" required />
+        </div>
+      </div>
+      <div class="fgroup">
+        <label data-fr="Nom de l'établissement *" data-ar="اسم المنشأة *">Nom de l'établissement *</label>
+        <input type="text" id="fEtab" placeholder="Hôtel / Restaurant / Café..." required />
+      </div>
+      <div class="frow">
+        <div class="fgroup">
+          <label data-fr="Email *" data-ar="البريد الإلكتروني *">Email *</label>
+          <input type="email" id="fEmail" placeholder="vous@exemple.com" required />
+        </div>
+        <div class="fgroup">
+          <label data-fr="Téléphone *" data-ar="الهاتف *">Téléphone *</label>
+          <input type="tel" id="fTel" placeholder="+212 ..." required />
+        </div>
+      </div>
+      <div class="fgroup">
+        <label data-fr="Poste à pourvoir *" data-ar="المنصب المطلوب *">Poste à pourvoir *</label>
+        <select id="fPoste" required>
+          <option value="" data-fr="Sélectionnez..." data-ar="اختر...">Sélectionnez...</option>
+          <option data-fr="Chef de cuisine" data-ar="رئيس الطهاة">Chef de cuisine</option>
+          <option data-fr="Serveur / Serveuse" data-ar="نادل / نادلة">Serveur / Serveuse</option>
+          <option data-fr="Commis de cuisine" data-ar="مساعد الطهي">Commis de cuisine</option>
+          <option data-fr="Réceptionniste" data-ar="موظف استقبال">Réceptionniste</option>
+          <option data-fr="Maître d'hôtel" data-ar="مدير قاعة">Maître d'hôtel</option>
+          <option data-fr="Barman / Barmaid" data-ar="بارمان">Barman / Barmaid</option>
+          <option data-fr="Femme de chambre" data-ar="عاملة غرف">Femme de chambre</option>
+          <option data-fr="Chef pâtissier" data-ar="رئيس الحلويات">Chef pâtissier</option>
+          <option data-fr="Autre" data-ar="منصب آخر">Autre</option>
+        </select>
+      </div>
+      <div class="frow">
+        <div class="fgroup">
+          <label data-fr="Ville *" data-ar="المدينة *">Ville *</label>
+          <input type="text" id="fVille" placeholder="Casablanca..." required />
+        </div>
+        <div class="fgroup">
+          <label data-fr="Nombre de postes" data-ar="عدد المناصب">Nombre de postes</label>
+          <input type="number" id="fNb" placeholder="1" min="1" />
+        </div>
+      </div>
+      <div class="fcheck">
+        <input type="checkbox" id="fConsent" required />
+        <label for="fConsent">
+          <span data-fr="J'accepte d'être contacté par Coin Carrière pour mon recrutement gratuit." data-ar="أوافق على التواصل معي من قِبل Coin Carrière بخصوص توظيفي المجاني.">J'accepte d'être contacté par Coin Carrière pour mon recrutement gratuit.</span>
+        </label>
+      </div>
+      <button type="submit" class="btn-primary btn-full btn-pulse">
+        <span data-fr="🚀 Obtenir mon recrutement gratuit" data-ar="🚀 احصل على توظيفي المجاني">🚀 Obtenir mon recrutement gratuit</span>
+      </button>
+    </form>
+
+    <div class="form-success" id="formSuccess" style="display:none">
+      <div class="fs-icon">🎉</div>
+      <h3 data-fr="Demande envoyée !" data-ar="تم إرسال الطلب!">Demande envoyée !</h3>
+      <p data-fr="Un conseiller Coin Carrière vous contactera dans les 24 prochaines heures." data-ar="سيتصل بك مستشار Coin Carrière خلال 24 ساعة.">Un conseiller Coin Carrière vous contactera dans les 24 prochaines heures.</p>
+    </div>
+
+    <div class="modal-trust">
+      <span>🔒 <span data-fr="Données sécurisées" data-ar="بيانات آمنة">Données sécurisées</span></span>
+      <span>✅ <span data-fr="Sans spam" data-ar="بدون بريد مزعج">Sans spam</span></span>
+      <span>⚡ <span data-fr="Réponse sous 24h" data-ar="رد خلال 24 ساعة">Réponse sous 24h</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════
+     STICKY BAR
+══════════════════════════════════════ -->
+<div class="sticky-bar" id="stickyBar">
+  <span data-fr="🎁 1er recrutement OFFERT !" data-ar="🎁 التوظيف الأول مجاني!">🎁 1er recrutement OFFERT !</span>
+  <button onclick="openModal()">
+    <span data-fr="Je commence →" data-ar="أبدأ →">Je commence →</span>
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
